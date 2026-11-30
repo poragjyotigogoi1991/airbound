@@ -6,11 +6,13 @@ p {
   font-size: 1.125rem !important;
   color: #fcfcfc !important;
 }
+
 /* Reducing detail text size */
 .ashby-job-posting-brief-details p {
   font-size: 0.875rem !important;
   color: #fcfcfc !important;
 }
+
 /* Reducing space between job and job details */
 .ashby-job-posting-brief-details {
   margin-top: 8px !important;
@@ -20,6 +22,7 @@ p {
 .ashby-job-posting-brief {
   border-bottom: 1px solid #353535 !important;
 }
+
 /* Inversing heading and detail of the job listing embed */
 ._titles_dea4p_33 {
   display: flex;
@@ -28,10 +31,12 @@ p {
   margin-left: 0px !important;
   margin-right: 0px !important;
 }
+
 /* Department headings hidden */
 .ashby-department-heading {
   display: none;
 }
+
 /* Diving job postings into two columns, falling back to stack on tablet and down */
 ._container_dea4p_28._section_1dvh9_340 {
   display: grid !important;
@@ -61,7 +66,6 @@ p {
 }
 
 /* Back to all jobs btn active state same as hover state*/
-
 .ashby-job-board-back-to-all-jobs-button {
   background-color: #21afff !important;
   color: #020202 !important;
@@ -70,6 +74,7 @@ p {
 .ashby-job-board-back-to-all-jobs-button svg {
   fill: #020202 !important;
 }
+
 /* Job details left container*/
 ._content_dea4p_70 {
   padding-left: 0px !important;
@@ -77,6 +82,7 @@ p {
 .ashby-job-posting-left-pane{
   padding-left: 0px !important;
 }
+
 /* Change input color*/
 .ashby-application-form-container input{
   border-color: #353535 !important;
@@ -87,8 +93,8 @@ p {
 .ashby-application-form-container input:hover{
   border-color: #21afff !important;
 }
-/* Change text area color*/
 
+/* Change text area color*/
 .ashby-application-form-container textarea{
   border-color: #353535 !important;
 }
