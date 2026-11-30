@@ -81,10 +81,10 @@ p {
 .ashby-application-form-container input{
   border-color: #353535 !important;
 }
-.ashby-application-form-container input: focus{
+.ashby-application-form-container input:focus{
   border-color: #21afff !important;
 }
-.ashby-application-form-container input: hover{
+.ashby-application-form-container input:hover{
   border-color: #21afff !important;
 }
 /* Change text area color*/
