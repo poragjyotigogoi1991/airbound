@@ -81,7 +81,12 @@ p {
 input{
   border-color: #353535 !important;
 }
-
+input: focus{
+  border-color: #21afff !important;
+}
+input: hover{
+  border-color: #21afff !important;
+}
 
 
 
