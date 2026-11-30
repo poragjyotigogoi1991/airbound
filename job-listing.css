@@ -105,11 +105,11 @@ p {
   border-color: #21afff !important;
 
 /* Breakpoint open filter button*/
-  button._filtersOpen_1dvh9_152 {
+  button[class*="_filtersOpen_"] {
   font-size: 0 !important;
   background-color: #21afff !important;
   }
-  button._filtersOpen_1dvh9_152::before {
+  button[class*="_filtersOpen_"]::before {
    content: "Filter Open Positions";
    font-size: 14px !important;
   } 
