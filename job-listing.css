@@ -115,10 +115,10 @@ p {
   button[class*="_filtersOpen_"]::after {
    content: "";
    display: inline-block;
-   width: 20px;  /* Adjust icon width */
-   height: 20px; /* Adjust icon height */
-   margin-top: 4px;
-   margin-left: 4px;
+   width: 20px !important;  /* Adjust icon width */
+   height: 20px !important; /* Adjust icon height */
+   margin-top: 4px !important;
+   margin-left: 4px !important;
    background-image: url("https://cdn.prod.website-files.com/68c2a094d221a98d7fd068c9/6b0d1c493a54506c8cfd3cd8_keyboard_arrow_down_24dp_21AFFF_FILL0_wght300_GRAD0_opsz24.svg");
    background-size: contain;
    background-repeat: no-repeat;
