@@ -58,6 +58,11 @@ p {
   max-width: 100% !important;
 }
 
+/* Back to all jobs btn active state same as hover state*/
 
+.ashby-job-board-back-to-all-jobs-button {
+  background-color: #21afff !important;
+  color: #020202 !important;
+}
 
 
