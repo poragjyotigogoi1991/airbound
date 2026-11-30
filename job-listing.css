@@ -78,13 +78,13 @@ p {
   padding-left: 0px !important;
 }
 /* Change input color*/
-input{
+.ashby-application-form-container input{
   border-color: #353535 !important;
 }
-input: focus{
+.ashby-application-form-container input: focus{
   border-color: #21afff !important;
 }
-input: hover{
+.ashby-application-form-container input: hover{
   border-color: #21afff !important;
 }
 
