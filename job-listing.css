@@ -108,11 +108,13 @@ p {
 @media screen and (max-width: 831px) {
 ._filtersOpen_1dvh9_152 {
   font-size: 0 !important;
+  background-color: #21afff !important;
 }
 ._filtersOpen_1dvh9_152::before {
    content: "Filter Open Positions";
-   font-size: var(--fontSizeSmall);
+   font-size: 14px !important;
 }
+  
 }
 
 
