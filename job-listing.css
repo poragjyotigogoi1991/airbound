@@ -11,6 +11,11 @@ p {
   font-size: 0.875rem !important;
   color: #fcfcfc !important;
 }
+/* Reducing space between job and job details */
+.ashby-job-posting-brief-details {
+  margin-top: 8px !important;
+}
+
 /* Reducing color intensity of job posting detail */
 .ashby-job-posting-brief {
   border-bottom: 1px solid #353535 !important;
