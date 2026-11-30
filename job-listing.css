@@ -112,6 +112,14 @@ p {
    content: "Filter Open Positions";
    font-size: 14px !important;
   } 
-
-
+  button[class*="_filtersOpen_"]::after {
+   content: "";
+   display: inline-block;
+   width: 16px;  /* Adjust icon width */
+   height: 16px; /* Adjust icon height */
+   background-image: url("https://cdn.prod.website-files.com/68c2a094d221a98d7fd068c9/6b0d1c493a54506c8cfd3cd8_keyboard_arrow_down_24dp_21AFFF_FILL0_wght300_GRAD0_opsz24.svg");
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: center;
+  } 
 
