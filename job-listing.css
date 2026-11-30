@@ -1,31 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500&display=swap');
-
+/* Matching body copy size to webflow site's body copy */
 p {
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 1.125rem !important;
   color: #fcfcfc !important;
 }
-
+/* Reducing detail text size */
 .ashby-job-posting-brief-details p {
   font-size: 0.875rem !important;
   color: #fcfcfc !important;
 }
-
+/* Reducing color intensity of job posting detail */
 .ashby-job-posting-brief {
   border-bottom: 1px solid #353535 !important;
 }
-
+/* Inversing heading and detail of the job listing embed */
 ._titles_dea4p_33 {
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-end;
 }
-
+/* Department headings hidden */
 .ashby-department-heading {
   display: none;
 }
-
+/* Diving job postings into two columns, falling back to stack on tablet and down */
 ._container_dea4p_28._section_1dvh9_340 {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr));
