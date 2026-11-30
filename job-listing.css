@@ -105,7 +105,6 @@ p {
   border-color: #21afff !important;
 
 /* Breakpoint open filter button*/
-@media (max-width: 831px) {
   ._filtersOpen_1dvh9_152 {
   font-size: 0 !important;
   background-color: #21afff !important;
@@ -114,7 +113,6 @@ p {
    content: "Filter Open Positions";
    font-size: 14px !important;
   } 
-}
 
 
 
