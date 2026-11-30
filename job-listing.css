@@ -104,6 +104,14 @@ p {
 .ashby-application-form-container textarea:hover{
   border-color: #21afff !important;
 }
+/* Change other input cards color*/
+.ashby-application-form-autofill-input-root {
+  border-color: #353535 !important;
+}
+.ashby-application-form-input-file {
+  border-color: #353535 !important;
+}
+
 /* Breakpoint open filter button*/
   button[class*="_filtersOpen_"] {
   font-size: 0 !important;
