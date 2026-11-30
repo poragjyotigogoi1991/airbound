@@ -103,7 +103,7 @@ p {
 }
 .ashby-application-form-container textarea:hover{
   border-color: #21afff !important;
-
+}
 /* Breakpoint open filter button*/
   button[class*="_filtersOpen_"] {
   font-size: 0 !important;
