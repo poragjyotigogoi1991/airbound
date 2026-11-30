@@ -47,7 +47,11 @@ p {
   max-width: 100% !important;
 }
 
-
+/* Increasing width of the job details container */
+._container_dea4p_28 {
+  width: 100% !important;
+  max-width: 100% !important;
+}
 
 
 
