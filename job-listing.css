@@ -70,4 +70,15 @@ p {
 .ashby-job-board-back-to-all-jobs-button svg {
   fill: #020202 !important;
 }
+/* Job details left container*/
+._content_dea4p_70 {
+  padding-left: 0px !important;
+}
+.ashby-job-posting-left-pane{
+  padding-left: 0px !important;
+}
+
+
+
+
 
