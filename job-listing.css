@@ -124,4 +124,10 @@ p {
    background-repeat: no-repeat;
    background-position: center;
   } 
+/* Reducing line height of job posting title*/
+.ashby-job-posting-brief-title {
+  line-height: 125%;
+}
+
+
 
