@@ -87,7 +87,15 @@ p {
 .ashby-application-form-container input: hover{
   border-color: #21afff !important;
 }
+/* Change text area color*/
 
-
+.ashby-application-form-container textarea{
+  border-color: #353535 !important;
+}
+.ashby-application-form-container textarea:focus{
+  border-color: #21afff !important;
+}
+.ashby-application-form-container textarea:hover{
+  border-color: #21afff !important;
 
 
