@@ -104,4 +104,16 @@ p {
 .ashby-application-form-container textarea:hover{
   border-color: #21afff !important;
 
+/* Breakpoint open filter button*/
+@media screen and (max-width: 831px) {
+._filtersContainer_1dvh9_135 button {
+  font-size: 0 !important;
+}
+._filtersContainer_1dvh9_135 button::before {
+   content: "Filter Open Positions";
+   font-size: var(--fontSizeSmall);
+}
+}
+
+
 
