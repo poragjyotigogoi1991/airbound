@@ -77,6 +77,10 @@ p {
 .ashby-job-posting-left-pane{
   padding-left: 0px !important;
 }
+/* Change input color*/
+input{
+  border-color: #353535 !important;
+}
 
 
 
