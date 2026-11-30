@@ -40,3 +40,15 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+/* Increasing width of the "All jobs" container */
+._sticky_5bhg5_298 {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+
+
+
+
+
