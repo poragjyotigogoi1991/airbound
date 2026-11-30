@@ -25,6 +25,7 @@ p {
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-end;
+  margin: 0px !important;
 }
 /* Department headings hidden */
 .ashby-department-heading {
