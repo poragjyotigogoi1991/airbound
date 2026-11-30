@@ -63,7 +63,9 @@ p {
 .ashby-job-board-back-to-all-jobs-button {
   background-color: #21afff !important;
   color: #020202 !important;
-  margin-bottom: 12px !important;
+  margin-bottom: 24px !important;
 }
-
+.ashby-job-board-back-to-all-jobs-button svg {
+  fill: #020202 !important;
+}
 
