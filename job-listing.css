@@ -108,6 +108,10 @@ p {
 .ashby-application-form-container input:hover{
   border-color: #21afff !important;
 }
+.ashby-application-form-container input::placeholder{
+  color: #585858 !important;
+}
+
 
 /* Change text area color*/
 .ashby-application-form-container textarea{
@@ -119,6 +123,10 @@ p {
 .ashby-application-form-container textarea:hover{
   border-color: #21afff !important;
 }
+.ashby-application-form-container textarea::placeholder{
+  color: #585858 !important;
+}
+
 /* Change other input cards color*/
 .ashby-application-form-autofill-input-root {
   border-color: #353535 !important;
