@@ -33,9 +33,11 @@ p {
 }
 
 /* Department headings hidden */
+/*
 .ashby-department-heading {
   display: none;
 }
+*/
 
 /* Diving job postings into two columns, falling back to stack on tablet and down */
 ._container_dea4p_28._section_1dvh9_340 {
