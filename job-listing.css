@@ -18,6 +18,11 @@ p {
   margin-top: 8px !important;
 }
 
+/* Removing top margin of job board heading*/
+.ashby-job-board-heading {
+  margin-top: 0px !important;
+}
+
 /* Reducing color intensity of job posting detail */
 .ashby-job-posting-brief {
   border-bottom: 1px solid #353535 !important;
