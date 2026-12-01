@@ -10,7 +10,7 @@ p {
 /* Reducing detail text size */
 .ashby-job-posting-brief-details p {
   font-size: 0.875rem !important;
-  color: #fcfcfc !important;
+  color: #585858 !important;
 }
 
 /* Reducing space between job and job details */
