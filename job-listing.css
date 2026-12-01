@@ -168,11 +168,11 @@ p {
 /* Job details rich text style */
 
 .ashby-job-posting-description p {
-  font-color: #b9b9b9 !important;
+  color: #b9b9b9 !important;
   font-size: 1rem !important;
 }
 .ashby-job-posting-description h2 {
-  font-color: #b9b9b9 !important;
+  color: #b9b9b9 !important;
 }
 
 /* Job details column size */
