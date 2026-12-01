@@ -145,5 +145,7 @@ p {
   line-height: 125%;
 }
 
-
-
+/* Changing background color of filter dropdowns*/
+.ashby-job-board-filter {
+  background-color: #202020 !important;
+}
