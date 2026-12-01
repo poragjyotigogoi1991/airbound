@@ -171,10 +171,11 @@ p {
   color: #b9b9b9 !important;
   font-size: 1rem !important;
 }
+/*
 .ashby-job-posting-description h2 {
   color: #b9b9b9 !important;
 }
-
+*/
 /* Job details column size */
 ._details_1dcj3_419 {
   grid-template-columns: 40% 60% !important;
