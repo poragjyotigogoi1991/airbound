@@ -36,6 +36,7 @@ p {
 .ashby-department-heading {
  /* display: none; */
   margin-bottom: 0px !important;
+  color: #21AFFF !important;
 }
 
 /* Diving job postings into two columns, falling back to stack on tablet and down */
