@@ -30,6 +30,7 @@ p {
   justify-content: flex-end;
   margin-left: 0px !important;
   margin-right: 0px !important;
+  padding-right: 2.5rem !important;
 }
 
 /* Department headings hidden */
