@@ -39,11 +39,17 @@ p {
   padding-right: 2.5rem !important;
 }
 
-/* Department headings hidden */
+/* Department headings color and gap */
 .ashby-department-heading {
  /* display: none; */
   margin-bottom: 0px !important;
   color: #21AFFF !important;
+  row-gap: 0px !important;
+}
+
+/* Department heading level, color */
+.ashby-department-heading-level {
+  color:#21AFFF !important;
 }
 
 /* Diving job postings into two columns, falling back to stack on tablet and down */
