@@ -21,6 +21,7 @@ p {
 /* Removing top margin of job board heading*/
 .ashby-job-board-heading {
   margin-top: 0px !important;
+  font-size: 2rem !important;
 }
 
 /* Reducing color intensity of job posting detail */
