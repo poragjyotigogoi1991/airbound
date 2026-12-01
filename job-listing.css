@@ -179,3 +179,8 @@ p {
 ._details_1dcj3_419 {
   grid-template-columns: 40% 60% !important;
 }
+/* Selecton color */
+::selection {
+    background-color: #21AFFF !important; /* Highlight background color */
+    color: #FFFFFF;            /* Highlighted text color */
+  }
