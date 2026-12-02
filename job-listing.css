@@ -177,7 +177,7 @@ p {
 }
 /* Job details column size */
 ._details_1dcj3_419 {
-  grid-template-columns: 40% 60% !important;
+  grid-template-columns: 50% 50% !important;
 }
 /* Selecton color */
 ::selection {
