@@ -6,6 +6,9 @@ p {
   font-size: 1.1rem !important;
   color: #fcfcfc !important;
 }
+@media (max-width: 480px) p {
+  font-size: 0.9rem !important;
+}
 
 /* Reducing detail text size */
 .ashby-job-posting-brief-details p {
