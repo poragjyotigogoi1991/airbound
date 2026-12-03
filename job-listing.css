@@ -6,9 +6,10 @@ p {
   font-size: 1.1rem !important;
   color: #fcfcfc !important;
 }
-@media (max-width: 480px) p {
+@media (max-width: 480px) {p {
   font-size: 0.9rem !important;
   color: #000000;
+}
 }
 
 /* Reducing detail text size */
