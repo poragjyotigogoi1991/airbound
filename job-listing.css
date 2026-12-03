@@ -181,6 +181,6 @@ p {
 }
 /* Selecton color */
 ::selection {
-    background-color: #21AFFF !important; /* Highlight background color */
-    color: #FFFFFF;            /* Highlighted text color */
+    background-color: #21AFFF !important;
+    color: #FFFFFF;
   }
