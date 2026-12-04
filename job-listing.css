@@ -46,6 +46,7 @@ p {
   margin-left: 0px !important;
   margin-right: 0px !important;
   padding-right: 2.5rem !important;
+  margin-bottom: 1rem !important;
 }
 
 /* Department headings color and gap */
@@ -151,6 +152,9 @@ p {
   button[class*="_filtersOpen_"]::before {
    content: "Filter Open Positions";
    font-size: 14px !important;
+   color: #b9b9b9 !important;
+   text-decoration: none;
+  
   } 
   button[class*="_filtersOpen_"]::after {
    content: "";
