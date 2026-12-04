@@ -168,6 +168,11 @@ p {
 .ashby-job-posting-brief-title {
   line-height: 125%;
 }
+@media (max-width: 992px) {
+  .ashby-job-posting-brief-title {
+    font-size: 1.25rem;
+  }
+}
 
 /* Changing background color of filter dropdowns*/
 .ashby-job-board-filter {
