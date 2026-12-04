@@ -170,7 +170,7 @@ p {
 }
 @media (max-width: 992px) {
   .ashby-job-posting-brief-title {
-    font-size: 1.25rem;
+    font-size: 1.25rem !important;
   }
 }
 
