@@ -37,6 +37,13 @@ p {
 .ashby-job-posting-brief {
   border-bottom: 0px solid #353535 !important;
 }
+@media (max-width: 480px) {
+  .ashby-job-posting-brief {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+}
+
 
 /* Inversing heading and detail of the job listing embed */
 ._titles_dea4p_33 {
