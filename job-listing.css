@@ -36,6 +36,8 @@ p {
 /* Reducing color intensity of job posting detail */
 .ashby-job-posting-brief {
   border-bottom: 0px solid #353535 !important;
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
 }
 @media (max-width: 480px) {
   .ashby-job-posting-brief {
