@@ -38,6 +38,7 @@ p {
   border-bottom: 0px solid #353535 !important;
   padding-top: 1.25rem !important;
   padding-bottom: 1.25rem !important;
+  box-shadow: none !important;
 }
 
 /* Inversing heading and detail of the job listing embed */
